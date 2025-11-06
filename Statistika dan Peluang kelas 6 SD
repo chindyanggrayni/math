@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>30 Soal Statistika & Peluang Kelas 6 SD (Literasi)</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 20px;
+            background-color: #f4f4f9;
+            color: #333;
+        }
+        .container {
+            max-width: 900px;
+            margin: auto;
+            background: #fff;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+        h1 {
+            color: #007bff;
+            text-align: center;
+            border-bottom: 2px solid #007bff;
+            padding-bottom: 10px;
+            margin-bottom: 30px;
+        }
+        .soal-item {
+            margin-bottom: 25px;
+            padding: 15px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            background-color: #ffffff;
+        }
+        .soal-item:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+        .pertanyaan {
+            font-weight: bold;
+            margin-bottom: 10px;
+            color: #333;
+        }
+        .tingkat-kesulitan {
+            font-size: 0.85em;
+            margin-bottom: 10px;
+            padding: 3px 8px;
+            border-radius: 5px;
+            display: inline-block;
+        }
+        .mudah { background-color: #d4edda; color: #155724; }
+        .menengah { background-color: #fff3cd; color: #856404; }
+        .sulit { background-color: #f8d7da; color: #721c24; }
+        .jawaban-container {
+            margin-top: 5px;
+            padding-left: 20px;
+        }
+        .jawaban-container label {
+            display: block;
+            margin-bottom: 5px;
+            cursor: pointer;
+        }
+        .jawaban-container input[type="radio"] {
+            margin-right: 8px;
+        }
+        .kunci-jawaban {
+            margin-top: 10px;
+            padding: 8px;
+            border-radius: 5px;
+            font-weight: bold;
+            display: none; /* Sembunyikan kunci jawaban secara default */
+            border-left: 5px solid #28a745;
+            background-color: #e2ffe8;
+            color: #28a745;
+            font-size: 0.9em;
+        }
+        button#toggle-kunci {
+            display: block;
+            margin: 20px auto;
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+            background-color: #28a745;
+            color: white;
+            border: none;
+            border-radius: 5px;
+        }
+    </style>
+    <script>
+        function toggleKunciJawaban() {
+            const kunci = document.querySelectorAll('.kunci-jawaban');
+            const tombol = document.getElementById('toggle-kunci');
+            kunci.forEach(item => {
+                if (item.style.display === 'block') {
+                    item.style.display = 'none';
+                } else {
+                    item.style.display = 'block';
+                }
+            });
+            if (tombol.innerText.includes('Tampilkan')) {
+                tombol.innerText = 'Sembunyikan Kunci Jawaban';
+            } else {
+                tombol.innerText = 'Tampilkan Kunci Jawaban';
+            }
+        }
+    </script>
+</head>
+<body>
+
+<div class="container">
+    <h1>📚 Kuis Statistika & Peluang - Kelas 6 SD (Literasi)</h1>
+    <p style="text-align: center; font-style: italic;">Total 30 Soal (9 Mudah, 15 Menengah, 6 Sulit)</p>
+    <hr>
+
+    <button id="toggle-kunci" onclick="toggleKunciJawaban()">Tampilkan Kunci Jawaban</button>
+    <hr>
+
+    <div class="soal-item">
+        <div class="tingkat-kesulitan mudah">Mudah (1/30)</div>
+        <div class="pertanyaan">1. Di hari Minggu, Rian mencatat jumlah kue yang terjual di toko ibunya. Kue bolu terjual 15, kue nastar 20, kue lapis 15, dan kue cokelat 25. Ibu ingin tahu kue mana yang paling populer dan paling banyak terjual hari itu. Kue jenis apakah yang menjadi **modus** penjualan?</div>
+        <div class="jawaban-container">
+            <label><input type="radio" name="soal1" value="A"> Kue nastar</label>
+            <label><input type="radio" name="soal1" value="B"> Kue bolu</label>
+            <label><input type="radio" name="soal1" value="C"> **Kue cokelat**</label>
+            <label><input type="radio" name="soal1" value="D"> Kue lapis</label>
+        </div>
+        <div class="kunci-jawaban">Kunci: C. Modus adalah nilai yang paling sering muncul (Kue Cokelat, 25 buah).</div>
+    </div>
+
+    <div class="soal-item">
+        <div class="tingkat-kesulitan mudah">Mudah (2/30)</div>
+        <div class="pertanyaan">2. Keluarga Lani menimbang berat badan adiknya selama 4 bulan. Bulan 1: 30 kg, Bulan 2: 32 kg, Bulan 3: 31 kg, Bulan 4: 33 kg. Lani ingin membuat daftar berat badannya di bulan ketiga. Berapa kilogram berat badan Lani pada **Bulan 3**?</div>
+        <div class="jawaban-container">
+            <label><input type="radio" name="soal2" value="A"> 30 kg</label>
+            <label><input type="radio" name="soal2" value="B"> **31 kg**</label>
+            <label><input type="radio" name="soal2" value="C"> 32 kg</label>
+            <label><input type="radio" name="soal2" value="D"> 33 kg</label>
+        </div>
+        <div class="kunci-jawaban">Kunci: B. Membaca data tunggal: Berat badan pada Bulan 3 adalah 31 kg.</div>
+    </div>
+
+    <div class="soal-item">
+        <div class="tingkat-kesulitan mudah">Mudah (3/30)</div>
+        <div class="pertanyaan">3. Kelompok belajar Budi mendapat nilai ulangan 8, 9, 7, 8, dan 10. Budi ingin mengetahui perbedaan nilai tertinggi dan terendah di kelompoknya. Berapakah **jangkauan** (selisih) antara nilai ulangan tertinggi dan terendah?</div>
+        <div class="jawaban-container">
+            <label><input type="radio" name="soal3" value="A"> 2</label>
+            <label><input type="radio" name="soal3" value="B"> 1</label>
+            <label><input type="radio" name="soal3" value="C"> 4</label>
+            <label><input type="radio" name="soal3" value="D"> **3**</label>
+        </div>
+        <div class="kunci-jawaban">Kunci: D. Jangkauan = Nilai Tertinggi (10) - Nilai Terendah (7) = 3.</div>
+    </div>
+
+    <div class="soal-item">
+        <div class="tingkat-kesulitan mudah">Mudah (4/30)</div>
+        <div class="pertanyaan">4. Di dalam kotak pensil Rina hanya ada 5 pensil warna merah. Rina menutup mata dan mengambil satu alat tulis dari kotak itu. Bagaimana **kemungkinan** Rina mengambil pensil warna merah?</div>
+        <div class="jawaban-container">
+            <label><input type="radio" name="soal4" value="A"> Lebih mungkin</label>
+            <label><input type="radio" name="soal4" value="B"> Mustahil terjadi</label>
+            <label><input type="radio" name="soal4" value="C"> Sama mungkin</label>
+            <label><input type="radio" name="soal4" value="D"> **Pasti terjadi**</label>
+        </div>
+        <div class="kunci-jawaban">Kunci: D. Karena hanya ada pensil merah, maka pasti terjadi.</div>
+    </div>
+
+    <div class="soal-item">
+        <div class="tingkat-kesulitan mudah">Mudah (5/30)</div>
+        <div class="pertanyaan">5. Pak Tono memiliki 10 ekor ayam dan 5 ekor bebek di kandangnya. Anaknya, Sasa, disuruh mengambil seekor kambing dari kandang tersebut. Bagaimana **kemungkinan** Sasa berhasil mengambil seekor kambing?</div>
+        <div class="jawaban-container">
+            <label><input type="radio" name="soal5" value="A"> Pasti terjadi</label>
+            <label><input type="radio" name="soal5" value="B"> Sama mungkin</label>
+            <label><input type="radio" name="soal5" value="C"> **Mustahil terjadi**</label>
+            <label><input type="radio" name="soal5" value="D"> Lebih mungkin</label>
+        </div>
+        <div class="kunci-jawaban">Kunci: C. Mustahil karena kambing tidak ada di dalam kandang.</div>
+    </div>
+
+    <div class="soal-item">
+        <div class="tingkat-kesulitan mudah">Mudah (6/30)</div>
+        <div class="pertanyaan">6. Sebuah diagram batang menunjukkan hasil panen padi desa Sukamaju. Tahun 2021: 50 ton, Tahun 2022: 60 ton, Tahun 2023: 55 ton. Paman ingin tahu hasil panen di tahun 2022. Berdasarkan data tersebut, berapakah hasil panen padi pada **tahun 2022**?</div>
+        <div class="jawaban-container">
+            <label><input type="radio" name="soal6" value="A"> 50 ton</label>
+            <label><input type="radio" name="soal6" value="B"> 55 ton</label>
+            <label><input type="radio" name="soal6" value="C"> **60 ton**</label>
+            <label><input type="radio" name="soal6" value="D"> 65 ton</label>
+        </div>
+        <div class="kunci-jawaban">Kunci: C. Membaca data tunggal: Hasil panen pada tahun 2022 adalah 60 ton.</div>
+    </div>
+
+    <div class="soal-item">
+        <div class="tingkat-kesulitan mudah">Mudah (7/30)</div>
+        <div class="pertanyaan">7. Toko mainan mencatat penjualan boneka (25 buah) dan mobil-mobilan (30 buah). Pemilik toko ingin tahu mainan mana yang terjual lebih sedikit. Mainan manakah yang penjualannya **lebih rendah**?</div>
+        <div class="jawaban-container">
+            <label><input type="radio" name="soal7" value="A"> Keduanya sama banyak</label>
+            <label><input type="radio" name="soal7" value="B"> Tidak bisa ditentukan</label>
+            <label><input type="radio" name="soal7" value="C"> Mobil-mobilan</label>
+            <label><input type="radio" name="soal7" value="D"> **Boneka**</label>
+        </div>
+        <div class="kunci-jawaban">Kunci: D. Penjualan boneka (25) lebih rendah dari mobil-mobilan (30).</div>
+    </div>
+
+    <div class="soal-item">
+        <div class="tingkat-kesulitan mudah">Mudah (8/30)</div>
+        <div class="pertanyaan">8. Ada sebuah kantong berisi 3 bola merah dan 3 bola biru. Jika kamu mengambil 1 bola tanpa melihat, bagaimana **kemungkinan** kamu mendapatkan bola merah dibandingkan bola biru?</div>
+        <div class="jawaban-container">
+            <label><input type="radio" name="soal8" value="A"> Lebih mungkin bola merah</label>
+            <label><input type="radio" name="soal8" value="B"> Mustahil bola biru</label>
+            <label><input type="radio" name="soal8" value="C"> **Sama mungkin**</label>
+            <label><input type="radio" name="soal8" value="D"> Pasti bola merah</label>
+        </div>
+        <div class="kunci-jawaban">Kunci: C. Jumlah kedua bola sama (3:3), jadi peluangnya sama.</div>
+    </div>
+
+    <div class="soal-item">
+        <div class="tingkat-kesulitan mudah">Mudah (9/30)</div>
+        <div class="pertanyaan">9. Nilai ujian IPA 5 siswa adalah 90, 85, 95, 80, dan 90. Ibu guru ingin memberikan hadiah kepada siswa dengan nilai tertinggi. Berapakah **nilai tertinggi** yang dicapai oleh siswa tersebut?</div>
+        <div class="jawaban-container">
+            <label><input type="radio" name="soal9" value="A"> 80</label>
+            <label><input type="radio" name="soal9" value="B"> 90</label>
+            <label><input type="radio" name="soal9" value="C"> **95**</label>
+            <label><input type="radio" name="soal9" value="D"> 85</label>
+        </div>
+        <div class="kunci-jawaban">Kunci: C. Nilai tertinggi (maksimum) adalah 95.</div>
+    </div>
+
+    <div class="soal-item">
+        <div class="tingkat-kesulitan menengah">Menengah (10/30)</div>
+        <div class="pertanyaan">10. Ayu mencatat uang saku adiknya selama 5 hari: Rp 5.000, Rp 4.000, Rp 6.000, Rp 5.000, dan Rp 5.000. Ayu ingin tahu rata-rata uang saku adiknya per hari. Berapakah **rata-rata (mean)** uang saku adik Ayu per hari?</div>
+        <div class="jawaban-container">
+            <label><input type="radio" name="soal10" value="A"> Rp 5.500</label>
+            <label><input type="radio" name="soal10" value="B"> Rp 4.000</label>
+            <label><input type="radio" name="soal10" value="C"> **Rp 5.000**</label>
+            <label><input type="radio" name="soal10" value="D"> Rp 6.000</label>
+        </div>
+        <div class="kunci-jawaban">Kunci: C. Total = Rp 25.000. Mean = 25.000 / 5 = Rp 5.000.</div>
+    </div>
+
+    <div class="soal-item">
+        <div class="tingkat-kesulitan menengah">Menengah (11/30)</div>
+        <div class="pertanyaan">11. Data tinggi badan (dalam cm) 7 siswa adalah 135, 140, 130, 145, 138, 132, 142. Kepala sekolah ingin tahu tinggi badan yang berada tepat di tengah urutan. Berapakah **median** (nilai tengah) dari data tinggi badan tersebut?</div>
+        <div class="jawaban-container">
+            <label><input type="radio" name="soal11" value="A"> 140 cm</label>
+            <label><input type="radio" name="soal11" value="B"> 135 cm</label>
+            <label><input type="radio" name="soal11" value="C"> **138 cm**</label>
+            <label><input type="radio" name="soal11" value="D"> 142 cm</label>
+        </div>
+        <div class="kunci-jawaban">Kunci: C. Urutan: 130, 132, 135, **138**, 140, 142, 145. Median adalah nilai ke-4 (138).</div>
+    </div>
+
+    <div class="soal-item">
+        <div class="tingkat-kesulitan menengah">Menengah (12/30)</div>
+        <div class="pertanyaan">12. Dalam sebuah kantong terdapat 2 kelereng hijau, 3 kelereng merah, dan 5 kelereng kuning. Total ada 10 kelereng. Dini mengambil 1 kelereng secara acak. Berapakah **peluang** Dini mengambil kelereng hijau?</div>
+        <div class="jawaban-container">
+            <label><input type="radio" name="soal12" value="A"> 3/10</label>
+            <label><input type="radio" name="soal12" value="B"> 5/10</label>
+            <label><input type="radio" name="soal12" value="C"> **2/10**</label>
+            <label><input type="radio" name="soal12" value="D"> 1/10</label>
+        </div>
+        <div class="kunci-jawaban">Kunci: C. Peluang = Jumlah Hijau / Total Kelereng = 2/10.</div>
+    </div>
+
+    <div class="soal-item">
+        <div class="tingkat-kesulitan menengah">Menengah (13/30)</div>
+        <div class="pertanyaan">13. Pak Anton berjualan es krim. Penjualan rasa stroberi 12 kali, cokelat 18 kali, vanila 15 kali, dan cokelat lagi 18 kali. Pak Anton ingin menyetok rasa yang paling laris. Rasa es krim apakah yang menjadi **modus** (paling sering terjual)?</div>
+        <div class="jawaban-container">
+            <label><input type="radio" name="soal13" value="A"> Stroberi</label>
+            <label><input type="radio" name="soal13" value="B"> Vanila</label>
+            <label><input type="radio" name="soal13" value="C"> **Cokelat**</label>
+            <label><input type="radio" name="soal13" value="D"> Tidak ada modus</label>
+        </div>
+        <div class="kunci-jawaban">Kunci: C. Rasa Cokelat terjual paling banyak (18 kali).</div>
+    </div>
+
+    <div class="soal-item">
+        <div class="tingkat-kesulitan menengah">Menengah (14/30)</div>
+        <div class="pertanyaan">14. Sebuah dadu bersisi 6 (angka 1 sampai 6) dilempar sekali. Anak-anak ingin tahu seberapa besar kemungkinan munculnya angka 4. Berapakah **peluang** munculnya mata dadu bernilai 4?</div>
+        <div class="jawaban-container">
+            <label><input type="radio" name="soal14" value="A"> 4/6</label>
+            <label><input type="radio" name="soal14" value="B"> **1/6**</label>
+            <label><input type="radio" name="soal14" value="C"> 2/6</label>
+            <label><input type="radio" name="soal14" value="D"> 0/6</label>
+        </div>
+        <div class="kunci-jawaban">Kunci: B. Hanya ada satu sisi angka 4 dari total 6 sisi. Peluang = 1/6.</div>
+    </div>
+
+    <div class="soal-item">
+        <div class="tingkat-kesulitan menengah">Menengah (15/30)</div>
+        <div class="pertanyaan">15. Hasil survei jumlah buku yang dibaca siswa kelas 6 dalam seminggu: 2 buku (8 siswa), 3 buku (10 siswa), 4 buku (2 siswa). Berapakah **rata-rata (mean)** jumlah buku yang dibaca oleh siswa kelas 6 per minggu?</div>
+        <div class="jawaban-container">
+            <label><input type="radio" name="soal15" value="A"> 3,0 buku</label>
+            <label><input type="radio" name="soal15" value="B"> **2,7 buku**</label>
+            <label><input type="radio" name="soal15" value="C"> 4,0 buku</label>
+            <label><input type="radio" name="soal15" value="D"> 2,5 buku</label>
+        </div>
+        <div class="kunci-jawaban">Kunci: B. Total Buku = (2x8) + (3x10) + (4x2) = 16 + 30 + 8 = 54. Total Siswa = 8 + 10 + 2 = 20. Mean = 54 / 20 = 2,7.</div>
+    </div>
+
+    <div class="soal-item">
+        <div class="tingkat-kesulitan menengah">Menengah (16/30)</div>
+        <div class="pertanyaan">16. Di toko buah, diagram gambar (piktogram) menunjukkan penjualan apel dan jeruk. Satu gambar apel (🍎) mewakili 10 kg. Ada 5 gambar 🍎 untuk apel dan 4 gambar 🍊 untuk jeruk. Berapakah **selisih berat penjualan** apel dan jeruk dalam kilogram?</div>
+        <div class="jawaban-container">
+            <label><input type="radio" name="soal16" value="A"> 1 kg</label>
+            <label><input type="radio" name="soal16" value="B"> 5 kg</label>
+            <label><input type="radio" name="soal16" value="C"> **10 kg**</label>
+            <label><input type="radio" name="soal16" value="D"> 90 kg</label>
+        </div>
+        <div class="kunci-jawaban">Kunci: C. Apel = 5 x 10 = 50 kg. Jeruk = 4 x 10 = 40 kg. Selisih = 50 - 40 = 10 kg.</div>
+    </div>
+
+    <div class="soal-item">
+        <div class="tingkat-kesulitan menengah">Menengah (17/30)</div>
+        <div class="pertanyaan">17. Dari 10 kali pelemparan koin, sisi 'Gambar' muncul 3 kali. Berapa kali sisi 'Angka' muncul?</div>
+        <div class="jawaban-container">
+            <label><input type="radio" name="soal17" value="A"> 3 kali</label>
+            <label><input type="radio" name="soal17" value="B"> 5 kali</label>
+            <label><input type="radio" name="soal17" value="C"> **7 kali**</label>
+            <label><input type="radio" name="soal17" value="D"> 10 kali</label>
+        </div>
+        <div class="kunci-jawaban">Kunci: C. Sisi Angka = Total Pelemparan - Sisi Gambar = 10 - 3 = 7 kali.</div>
+    </div>
+
+    <div class="soal-item">
+        <div class="tingkat-kesulitan menengah">Menengah (18/30)</div>
+        <div class="pertanyaan">18. Skor lomba robotik 6 siswa adalah 85, 90, 75, 95, 80, 70. Panitia ingin menentukan skor tengah sebagai batas. Berapakah **median** (nilai tengah) dari skor lomba robotik tersebut?</div>
+        <div class="jawaban-container">
+            <label><input type="radio" name="soal18" value="A"> **82,5**</label>
+            <label><input type="radio" name="soal18" value="B"> 80</label>
+            <label><input type="radio" name="soal18" value="C"> 85</label>
+            <label><input type="radio" name="soal18" value="D"> 82</label>
+        </div>
+        <div class="kunci-jawaban">Kunci: A. Urutan: 70, 75, **80**, **85**, 90, 95. Median = (80 + 85) / 2 = 82,5.</div>
+    </div>
+
+    <div class="soal-item">
+        <div class="tingkat-kesulitan menengah">Menengah (19/30)</div>
+        <div class="pertanyaan">19. Dalam sebuah kelas, ada 15 siswa laki-laki dan 20 siswa perempuan. Guru akan memilih satu ketua kelas secara acak. Berapakah **peluang** terpilihnya siswa laki-laki sebagai ketua kelas?</div>
+        <div class="jawaban-container">
+            <label><input type="radio" name="soal19" value="A"> 15/20</label>
+            <label><input type="radio" name="soal19" value="B"> 20/35</label>
+            <label><input type="radio" name="soal19" value="C"> **15/35**</label>
+            <label><input type="radio" name="soal19" value="D"> 1/35</label>
+        </div>
+        <div class="kunci-jawaban">Kunci: C. Total Siswa = 15 + 20 = 35. Peluang Laki-laki = 15/35. (Bisa disederhanakan menjadi 3/7).</div>
+    </div>
+
+    <div class="soal-item">
+        <div class="tingkat-kesulitan menengah">Menengah (20/30)</div>
+        <div class="pertanyaan">20. Sebuah diagram batang menunjukkan suhu tertinggi di Kota A selama 5 hari: Hari 1 ($ 28^\circ C $), Hari 2 ($ 30^\circ C $), Hari 3 ($ 27^\circ C $), Hari 4 ($ 31^\circ C $), Hari 5 ($ 29^\circ C $). Petugas cuaca ingin tahu variasi suhu selama periode tersebut. Berapakah **jangkauan** (range) suhu tertinggi di Kota A selama 5 hari tersebut?</div>
+        <div class="jawaban-container">
+            <label><input type="radio" name="soal20" value="A"> $ 3^\circ C $</label>
+            <label><input type="radio" name="soal20" value="B"> **$ 4^\circ C $**</label>
+            <label><input type="radio" name="soal20" value="C"> $ 2^\circ C $</label>
+            <label><input type="radio" name="soal20" value="D"> $ 5^\circ C $</label>
+        </div>
+        <div class="kunci-jawaban">Kunci: B. Jangkauan = Maksimum ($ 31^\circ C $) - Minimum ($ 27^\circ C $) = $ 4^\circ C $.</div>
+    </div>
+
+    <div class="soal-item">
+        <div class="tingkat-kesulitan menengah">Menengah (21/30)</div>
+        <div class="pertanyaan">21. Kotak A berisi 1 bola merah dan 9 bola biru. Kotak B berisi 5 bola merah dan 5 bola biru. Jika kamu mengambil satu bola dari Kotak B. Bagaimana **kemungkinan** mendapatkan bola merah dari Kotak B?</div>
+        <div class="jawaban-container">
+            <label><input type="radio" name="soal21" value="A"> Pasti terjadi</label>
+            <label><input type="radio" name="soal21" value="B"> **Sama mungkin**</label>
+            <label><input type="radio" name="soal21" value="C"> Lebih mungkin</label>
+            <label><input type="radio" name="soal21" value="D"> Mustahil terjadi</label>
+        </div>
+        <div class="kunci-jawaban">Kunci: B. Jumlah bola merah dan biru di Kotak B sama (5:5), jadi peluangnya sama mungkin.</div>
+    </div>
+
+    <div class="soal-item">
+        <div class="tingkat-kesulitan menengah">Menengah (22/30)</div>
+        <div class="pertanyaan">22. Rata-rata tinggi badan 4 anggota tim basket adalah 150 cm. Pelatih ingin tahu total tinggi badan seluruh anggota tim. Berapakah **total tinggi badan** keempat anggota tim basket tersebut?</div>
+        <div class="jawaban-container">
+            <label><input type="radio" name="soal22" value="A"> 300 cm</label>
+            <label><input type="radio" name="soal22" value="B"> 500 cm</label>
+            <label><input type="radio" name="soal22" value="C"> **600 cm**</label>
+            <label><input type="radio" name="soal22" value="D"> 750 cm</label>
+        </div>
+        <div class="kunci-jawaban">Kunci: C. Total = Rata-rata x Jumlah Data = 150 cm x 4 = 600 cm.</div>
+    </div>
+
+    <div class="soal-item">
+        <div class="tingkat-kesulitan menengah">Menengah (23/30)</div>
+        <div class="pertanyaan">23. Joni memiliki 3 jenis pensil warna (merah, biru, hijau) dan 2 jenis penghapus (besar, kecil). Joni akan mengambil satu pensil dan satu penghapus. Berapa banyak **pasangan pensil dan penghapus berbeda** yang mungkin diambil Joni?</div>
+        <div class="jawaban-container">
+            <label><input type="radio" name="soal23" value="A"> 5 pasangan</label>
+            <label><input type="radio" name="soal23" value="B"> **6 pasangan**</label>
+            <label><input type="radio" name="soal23" value="C"> 8 pasangan</label>
+            <label><input type="radio" name="soal23" value="D"> 12 pasangan</label>
+        </div>
+        <div class="kunci-jawaban">Kunci: B. Kombinasi = Pilihan Pensil x Pilihan Penghapus = 3 x 2 = 6 pasangan.</div>
+    </div>
+
+    <div class="soal-item">
+        <div class="tingkat-kesulitan menengah">Menengah (24/30)</div>
+        <div class="pertanyaan">24. Hasil penjualan buku cerita (10), buku pelajaran (15), majalah (10), dan komik (25). Pemilik toko membandingkan rata-rata penjualan dengan jenis buku terlaris. Berapakah **selisih** antara jumlah penjualan **modus** (terlaris) dengan **rata-rata (mean)** penjualan?</div>
+        <div class="jawaban-container">
+            <label><input type="radio" name="soal24" value="A"> 5</label>
+            <label><input type="radio" name="soal24" value="B"> **10**</label>
+            <label><input type="radio" name="soal24" value="C"> 15</label>
+            <label><input type="radio" name="soal24" value="D"> 25</label>
+        </div>
+        <div class="kunci-jawaban">Kunci: B. Modus (Komik) = 25. Mean = (10+15+10+25)/4 = 60/4 = 15. Selisih = 25 - 15 = 10.</div>
+    </div>
+
+    <div class="soal-item">
+        <div class="tingkat-kesulitan sulit">Sulit (25/30)</div>
+        <div class="pertanyaan">25. Nilai ulangan 5 siswa adalah 80, 75, 90, 85, dan $x$. Jika rata-rata nilai kelima siswa tersebut adalah 84. Kepala sekolah ingin tahu nilai $x$. Berapakah nilai $x$ dari siswa kelima tersebut?</div>
+        <div class="jawaban-container">
+            <label><input type="radio" name="soal25" value="A"> 85</label>
+            <label><input type="radio" name="soal25" value="B"> **90**</label>
+            <label><input type="radio" name="soal25" value="C"> 95</label>
+            <label><input type="radio" name="soal25" value="D"> 75</label>
+        </div>
+        <div class="kunci-jawaban">Kunci: B. Total Nilai = 84 x 5 = 420. Nilai Diketahui = 80+75+90+85 = 330. x = 420 - 330 = 90.</div>
+    </div>
+
+    <div class="soal-item">
+        <div class="tingkat-kesulitan sulit">Sulit (26/30)</div>
+        <div class="pertanyaan">26. Sebuah dadu dilempar sekali. Andi ingin tahu peluang munculnya mata dadu **genap (2, 4, 6) atau prima (2, 3, 5)**. Berapakah peluang munculnya mata dadu genap atau prima?</div>
+        <div class="jawaban-container">
+            <label><input type="radio" name="soal26" value="A"> 4/6</label>
+            <label><input type="radio" name="soal26" value="B"> **5/6**</label>
+            <label><input type="radio" name="soal26" value="C"> 3/6</label>
+            <label><input type="radio" name="soal26" value="D"> 6/6</label>
+        </div>
+        <div class="kunci-jawaban">Kunci: B. Angka genap atau prima adalah {2, 3, 4, 5, 6} (total 5 angka). Peluang = 5/6.</div>
+    </div>
+
+    <div class="soal-item">
+        <div class="tingkat-kesulitan sulit">Sulit (27/30)</div>
+        <div class="pertanyaan">27. Rata-rata berat 9 karung beras adalah 50 kg. Jika ditambahkan 1 karung beras baru, rata-rata berat menjadi 52 kg. Petani ingin tahu berat karung baru. Berapakah berat karung beras yang **baru** ditambahkan itu?</div>
+        <div class="jawaban-container">
+            <label><input type="radio" name="soal27" value="A"> 52 kg</label>
+            <label><input type="radio" name="soal27" value="B"> 55 kg</label>
+            <label><input type="radio" name="soal27" value="C"> **70 kg**</label>
+            <label><input type="radio" name="soal27" value="D"> 61 kg</label>
+        </div>
+        <div class="kunci-jawaban">Kunci: C. Total Awal = 9 x 50 = 450 kg. Total Akhir = 10 x 52 = 520 kg. Berat Karung Baru = 520 - 450 = 70 kg.</div>
+    </div>
+
+    <div class="soal-item">
+        <div class="tingkat-kesulitan sulit">Sulit (28/30)</div>
+        <div class="pertanyaan">28. Ibu membuat menu makan siang dengan 3 pilihan lauk (ayam, ikan, telur) dan 4 pilihan sayur (bayam, sop, kangkung, capcay). Setiap menu harus terdiri dari 1 lauk dan 1 sayur. Berapa banyak **kombinasi** menu makan siang berbeda yang bisa dibuat Ibu?</div>
+        <div class="jawaban-container">
+            <label><input type="radio" name="soal28" value="A"> 7 kombinasi</label>
+            <label><input type="radio" name="soal28" value="B"> 10 kombinasi</label>
+            <label><input type="radio" name="soal28" value="C"> **12 kombinasi**</label>
+            <label><input type="radio" name="soal28" value="D"> 16 kombinasi</label>
+        </div>
+        <div class="kunci-jawaban">Kunci: C. Kombinasi = Pilihan Lauk x Pilihan Sayur = 3 x 4 = 12.</div>
+    </div>
+
+    <div class="soal-item">
+        <div class="tingkat-kesulitan sulit">Sulit (29/30)</div>
+        <div class="pertanyaan">29. Hasil ulangan Matematika: 5 siswa mendapat 70, 10 siswa mendapat 80, 5 siswa mendapat 90. Nilai tertinggi yang didapat siswa adalah 90. Apa pernyataan yang **BENAR** mengenai data nilai ulangan tersebut?</div>
+        <div class="jawaban-container">
+            <label><input type="radio" name="soal29" value="A"> Modus lebih besar dari rata-rata.</label>
+            <label><input type="radio" name="soal29" value="B"> Rata-rata lebih kecil dari median.</label>
+            <label><input type="radio" name="soal29" value="C"> Median lebih besar dari modus.</label>
+            <label><input type="radio" name="soal29" value="D"> **Rata-rata, modus, dan median nilainya sama, yaitu 80.**</label>
+        </div>
+        <div class="kunci-jawaban">Kunci: D. Modus=80. Mean=(5x70 + 10x80 + 5x90)/20 = (350+800+450)/20 = 1600/20 = 80. Median (nilai tengah dari 20 data) = 80.</div>
+    </div>
+
+    <div class="soal-item">
+        <div class="tingkat-kesulitan sulit">Sulit (30/30)</div>
+        <div class="pertanyaan">30. Dalam sebuah kotak ada 5 permen rasa kopi dan 5 permen rasa mint. Ana mengambil 1 permen rasa kopi dan memakannya. Lalu Bima mengambil 1 permen lagi secara acak. Berapakah **peluang** Bima mengambil permen rasa mint?</div>
+        <div class="jawaban-container">
+            <label><input type="radio" name="soal30" value="A"> 5/10</label>
+            <label><input type="radio" name="soal30" value="B"> 4/9</label>
+            <label><input type="radio" name="soal30" value="C"> **5/9**</label>
+            <label><input type="radio" name="soal30" value="D"> 1/2</label>
+        </div>
+        <div class="kunci-jawaban">Kunci: C. Sisa permen = 9. Sisa Mint = 5. Peluang = 5/9.</div>
+    </div>
+</div>
+
+</body>
+</html>
